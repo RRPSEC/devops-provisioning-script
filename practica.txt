@@ -1,0 +1,2 @@
+DevOps is all about automation
+Linux is the foundation
